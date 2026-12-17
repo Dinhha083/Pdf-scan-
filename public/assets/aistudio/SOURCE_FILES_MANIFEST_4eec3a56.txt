@@ -1,0 +1,38 @@
+REPLIGO OCR REFERENCE PACKAGE
+=============================
+
+Branch: table-zoom-reflow-2-image-trace
+Commit: 76db3831270c33f3896865188437518ecaca858c
+Repository: https://github.com/dinhha19tb/RepliGo-Reverse-Engineering
+
+PDF fixtures included:
+- PDF Scan.pdf: original scanned PDF
+- PDF Scan OCR RepliGo.pdf: OCR-processed reference PDF that RepliGo Reader can reflow
+
+IMPORTANT:
+This ZIP contains both PDF fixtures and a source-file manifest with direct GitHub links.
+The GitHub source files are NOT embedded in this archive; they must be downloaded from
+the connected/private repository using an account with access.
+
+Required source files:
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/Blocker.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/CharObj.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/WordObj.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/TextLineObj.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/BlockObj.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/ReflowBlockObj.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/ReflowTextLineObj.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/PathColl.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/blocker/ImageColl.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/render/TextObj.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/render/FontObj.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/pdf/RenderOutputDev.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/pdf/Gfx.java
+- https://github.com/dinhha19tb/RepliGo-Reverse-Engineering/tree/table-zoom-reflow-2-image-trace/blob/table-zoom-reflow-2-image-trace/jadx/reader/pdf/GfxFont.java
+
+Suggested upload order to Google AI Studio:
+1. Both PDF fixtures in this ZIP.
+2. Blocker.java and the blocker model classes.
+3. TextObj.java, FontObj.java, RenderOutputDev.java, Gfx.java and GfxFont.java.
+
+Use the exact branch and commit above so the source matches the analysis.

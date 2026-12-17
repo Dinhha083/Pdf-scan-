@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">RepliGo OCR Creator</string>
+    <string name="nav_home">Documents</string>
+    <string name="nav_ocr">OCR Editor</string>
+    <string name="nav_preview">PDF Preview</string>
+    <string name="nav_export">Export &amp; Verify</string>
+    <string name="action_pick_pdf">Import Scanned PDF</string>
+    <string name="action_pick_images">Select Scan Images</string>
+    <string name="action_camera_scan">Camera Scan</string>
+    <string name="action_run_fixture">Run Reference 5-Page Fixture</string>
+    <string name="mode_reference_matching">Mode A: RepliGo Reference Matching (Tr 0)</string>
+    <string name="mode_reflow_first">Mode B: RepliGo Reflow-First (Tr 3)</string>
+    <string name="mode_searchable_standard">Searchable PDF (Standard Tr 3)</string>
+</resources>

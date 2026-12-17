@@ -1,0 +1,6 @@
+{
+  "name": "RepliGo OCR Creator",
+  "description": "Native Android OCR PDF creator engineered for RepliGo Reader text reconstruction, vector tables, illustrations, and mobile reflow compatibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
